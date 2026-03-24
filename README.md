@@ -1,0 +1,2 @@
+# TraceMate
+Simple log analyser 
